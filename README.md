@@ -1,8 +1,22 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="出口影像 · knowledge-capture" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://tzukaoltd.com"><b>tzukaoltd.com</b></a> ·
+  <a href="https://tzukaoltd.com/links">服務入口</a> ·
+  <a href="mailto:keng@tzukaoltd.com">keng@tzukaoltd.com</a>
+</p>
+
+---
+
 # knowledge-capture
 
 跟 Claude 討論 30 分鐘得到一個結論 → 對話關掉 → 結論消失。
 
 這個 Claude Code skill 解這件事。
+
+> 本工具是 [出口影像](https://tzukaoltd.com) 內部 AI 產線的知識捕捉元件，整理成獨立 skill 分享給同行朋友。
 
 ---
 
